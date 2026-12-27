@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.travel-card {
+    display: flex;
+    background-color: white;
+    width: 800px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.card-image {
+    width: 50%;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+
+.card-content {
+    width: 50%;
+    padding: 35px;
+}
+
+.category {
+    color: gray;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 30px;
+    color: #263746;
+    margin: 15px 0;
+}
+
+.description {
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.details {
+    display: flex;
+    gap: 15px;
+    color: #159b91;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.price {
+    color: #159b91;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.price small {
+    color: #888;
+    font-size: 13px;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #159b91;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #10786f;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+
+    .travel-card {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .card-image {
+        width: 100%;
+        height: 230px;
+    }
+
+    .card-content {
+        width: 100%;
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
